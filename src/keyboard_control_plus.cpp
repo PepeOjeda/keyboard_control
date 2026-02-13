@@ -1,6 +1,5 @@
 #include <rclcpp/rclcpp.hpp>
 #include <geometry_msgs/msg/twist.hpp>
-#include <signal.h>
 #include <termios.h>
 #include <stdio.h>
 #include <stdlib.h>
